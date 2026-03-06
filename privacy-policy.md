@@ -74,7 +74,7 @@ Depending on your location, you may have rights including:
 - **Portability:** Obtain your data in a structured, portable format.
 - **Objection:** Object to certain processing activities.
 
-To exercise these rights, contact us at **[Protafy.app@gmail.com]**.
+To exercise these rights, contact us at **[protafy.app@outlook.com]**.
 
 
 ## 7. International Data Transfers
@@ -89,7 +89,7 @@ We may update this Privacy Policy periodically. The updated version will be post
 
 If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at:
 
-**Email:** [protafy.app@gmail.com]  
+**Email:** [protafy.app@outlook.com]  
 **App:** Protafy (iOS)
 
 ---
