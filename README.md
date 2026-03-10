@@ -27,3 +27,15 @@ Changes to legal documents should be reflected in the "Last Updated" date on eac
 ---
 
 **Protafy App:** Available on iOS App Store
+
+
+# Protafy Support
+
+If you need help with Protafy, please contact us.
+
+Email: protafy.app@outlook.com
+
+Common issues:
+- Activity tracking
+- Skill points not updating
+- Bug reports
